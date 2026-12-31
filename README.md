@@ -17,14 +17,14 @@
 
 ```bash
 curl -fsSL https://raw.githubusercontent.com/minghaoboy/study/main/ss2022.sh -o /root/ss2022.sh &&
-  bash /root/ss2022.sh --show
+  bash ss2022.sh
 ```
 
 ### Snell v6
 
 ```bash
 curl -fsSL https://raw.githubusercontent.com/minghaoboy/study/main/snell-v6.sh -o /root/snell-v6.sh &&
-  bash /root/snell-v6.sh --show
+  bash snell-v6.sh
 ```
 
 > [!WARNING]
